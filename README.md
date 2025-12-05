@@ -66,7 +66,7 @@ Certifique-se de que os arquivos .json estão na pasta indicada.
 No terminal, execute:
 
 ```bash
-python extrator.py
+python verificador.py
 ```
 ### 📤 Resultados
 Após rodar o script, ele irá gerar na mesma pasta raiz o arquivo:
